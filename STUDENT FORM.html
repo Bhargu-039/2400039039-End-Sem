@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <div class="container">
+        <div class="progress">Step <span id="currentStep">1</span> of 2</div>
+        
+        <form id="registrationForm">
+            <!-- Step 1: Name -->
+            <div class="form-step active" id="step1">
+                <h2>Step 1: Enter Your Name</h2>
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="button-group">
+                    <button type="button" class="btn-next" onclick="nextStep()">Next</button>
+                </div>
+            </div>
+
+            <!-- Step 2: Email -->
+            <div class="form-step" id="step2">
+                <h2>Step 2: Enter Your Email</h2>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="button-group">
+                    <button type="button" class="btn-back" onclick="prevStep()">Back</button>
+                    <button type="submit" class="btn-submit">Submit</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
